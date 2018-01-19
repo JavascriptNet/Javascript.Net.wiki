@@ -24,6 +24,8 @@ SetParameter(string iName, Object iObject);
  context.SetParameter("console", new SystemConsole());
  context.SetParameter("message", "Hello World !\n");
 ```
+Simple values and arrays will be converted into native JavaScript objects.
+Classes are wrapped, and uses of their methods and properties will be forwarded to the original .Net object.
 
 ## Get a parameter from the Javascript context
 GetParameter(string iName);
