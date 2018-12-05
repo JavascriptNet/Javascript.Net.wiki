@@ -1,5 +1,6 @@
 # Quick Start
-This section provides documentation to get quickly started to embed and run Javascript .NET in your application.
+This section provides documentation to get quickly started to embed and run Javascript .NET in your application.  See [Reference](Reference) for details.
+
 ## Download Javascript .NET
 Download the Javascript .NET latest binary release here. The contained Noesis.Javascript.dll assembly and the Microsoft Runtime Library files in the same directory are all that is required to run Javascript .NET.
 ## Create a new project
